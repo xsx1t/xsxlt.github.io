@@ -1,14 +1,19 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
   <title>La Belle Personne</title>
   <style>
     body {
       font-family: Arial, sans-serif;
       text-align: center;
-      background: #f4f4f4;
+      background: #f0f0f0;
       margin: 0;
       padding: 20px;
+    }
+    h1 {
+      color: #333;
     }
     video {
       max-width: 100%;
@@ -21,9 +26,9 @@
 </head>
 <body>
   <h1>La Belle Personne</h1>
-  <video controls autoplay muted>
-    <source src="https://archive.org/download/la-belle-personne/la%20belle%20personne.ia.mp4" type="video/mp4">
-    Your browser does not support the video tag.
+  <video controls autoplay muted playsinline>
+    <source src="https://archive.org/download/la-belle-personne/la%20belle%20personne.ia.mp4" type="video/mp4" />
+    Your browser does not support the video tag. Please use a modern browser.
   </video>
 </body>
 </html>   
